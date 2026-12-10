@@ -1,0 +1,10 @@
+{
+  "name": "univapay",
+  "version": "0.1.0",
+  "description": "Integrate and consume the APIMatic-generated Univapay Public API SDK — bundled skills for csharp, Java, php, Python, ruby, TypeScript.",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Univapay",
+    "developerName": "Univapay Support"
+  }
+}
