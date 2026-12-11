@@ -24,7 +24,7 @@ handling, retries, testing), see the companion API-agnostic skills: `java-client
 | --- | --- |
 | API | `Univapay Public API` |
 | Runtime dependencies | `io.apimatic:core`, `io.apimatic:core-interfaces`, `io.apimatic:okhttp-client-adapter` (version ranges pinned in `pom.xml`); Jackson and OkHttp3 arrive transitively |
-| Maven coordinates | `com.univapay:univapay-client-sdk:1.2.3` — the `<groupId>`/`<artifactId>`/`<version>` in `pom.xml` |
+| Maven coordinates | `com.univapay:univapay-client-sdk:1.2.4` — the `<groupId>`/`<artifactId>`/`<version>` in `pom.xml` |
 | Client | a single `public final class {Api}Client`, built with `new {Api}Client.Builder()...build()` — there is **no public constructor**. This SDK ships no generated interfaces, so it is declared `implements Configuration` and no client interface is generated |
 | Configuration | `Configuration` is a **read-only interface** the client implements (`getEnvironment()`, `getHttpClientConfig()`, `getBaseUri()`), *not* an options object you pass in. Everything is set on the `Builder` |
 | Auth | **this API declares at least one security scheme**, so `<root>/authentication/` exists and the client builder carries a credential setter per scheme: a `{Scheme}Model` built with its own nested `Builder` and handed to `.{scheme}Credentials(model)` for most schemes, but an API whose **only** scheme is an OAuth 2 grant drops the suffix (`.clientCredentialsAuth(model)`, `.authorizationCodeAuth(model)`). This is **not** the no-auth case, so read the real setter names off `{Api}Client.java` rather than concluding there is none. See **java-authentication** |
@@ -75,21 +75,21 @@ The SDK is a Maven source project. Add it as a normal dependency:
 <dependency>
     <groupId>com.univapay</groupId>
     <artifactId>univapay-client-sdk</artifactId>
-    <version>1.2.3</version>
+    <version>1.2.4</version>
 </dependency>
 ```
 
 Gradle consumers use the same coordinates:
 
 ```groovy
-implementation 'com.univapay:univapay-client-sdk:1.2.3'
+implementation 'com.univapay:univapay-client-sdk:1.2.4'
 ```
 
 Then make the artifact resolvable the way this SDK was distributed:
 
 ```bash
 # Make the artifact resolvable, then build normally:
-mvn dependency:get -Dartifact=com.univapay:univapay-client-sdk:1.2.3
+mvn dependency:get -Dartifact=com.univapay:univapay-client-sdk:1.2.4
 ```
 
 A rebuilt SDK carries a new version, and a stale `<version>` in the consuming `pom.xml` keeps resolving
@@ -123,13 +123,13 @@ Clone it and read the clone — it is the source this pack documents:
 git clone --filter=blob:none --branch main https://github.com/univapay/univapay-client-java-sdk
 ```
 
-**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.3`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
+**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.4`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
 
 An existing copy, if you already have one, is in whichever of these applies:
 
 - the **unpacked SDK directory** you were given (the one containing `pom.xml` and `src/main/java/`); or
 - the sources jar in your local Maven repository under
-  `~/.m2/repository/<groupId as directories>/univapay-client-sdk/1.2.3/`.
+  `~/.m2/repository/<groupId as directories>/univapay-client-sdk/1.2.4/`.
 
 Treat it as a read-only reference and grep it locally.
 
