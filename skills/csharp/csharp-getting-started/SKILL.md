@@ -24,7 +24,7 @@ retries, testing), see the companion API-agnostic skills: `csharp-client-initial
 | --- | --- |
 | API | `Univapay Public API` |
 | Runtime dependencies | `APIMatic.Core`, `Microsoft.CSharp`, `Microsoft.Extensions.Configuration.Binder`; a build adds more — **read the `PackageReference` rows in the `.csproj`**. Newtonsoft.Json arrives **transitively** |
-| Package id | `Univapay.ClientSdk` (version `1.2.4`) — the `<AssemblyName>`, and the only string `dotnet add package` accepts |
+| Package id | `Univapay.ClientSdk` (version `1.2.5`) — the `<AssemblyName>`, and the only string `dotnet add package` accepts |
 | Install | `dotnet add package Univapay.ClientSdk` |
 | Root namespace | `UnivaPay` — **also the project name, folder and `.csproj` file name**, and what every `using` references |
 | Target framework | `netstandard2.0` |
@@ -184,7 +184,7 @@ surface without saying so.
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="Univapay.ClientSdk" Version="1.2.4" />
+  <PackageReference Include="Univapay.ClientSdk" Version="1.2.5" />
 </ItemGroup>
 ```
 
@@ -210,7 +210,7 @@ Clone it and read the clone — it is the source this pack documents:
 git clone --filter=blob:none --branch main https://github.com/univapay/univapay-client-dotnet-sdk
 ```
 
-**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.4`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
+**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.5`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
 
 An existing copy, if you already have one, is the **unpacked SDK directory** you were given (the one
 containing the `.sln`, `README.md`, `doc/` and the `UnivaPay/` project folder), or the copy
