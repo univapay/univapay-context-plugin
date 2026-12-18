@@ -24,7 +24,7 @@ the companion API-agnostic skills: `python-client-initialization`, `python-authe
 | --- | --- |
 | API | `Univapay Public API` |
 | Runtime dependencies | `apimatic-core`, `apimatic-core-interfaces`, `apimatic-requests-client-adapter`, `python-dotenv` — see `dependencies` in `pyproject.toml` (mirrored in `requirements.txt`) |
-| pip distribution | `univapay-client-sdk` (version `1.2.5`) — the `name` under `[project]` in `pyproject.toml` |
+| pip distribution | `univapay-client-sdk` (version `1.2.6`) — the `name` under `[project]` in `pyproject.toml` |
 | Import package | `univapayclientsdk` — the top-level directory beside `pyproject.toml`; **not necessarily the same string as the pip distribution id** |
 | Install | `pip install univapay-client-sdk` |
 | Client | `UnivapayClientSdkClient` in `univapayclientsdk/univapay_client_sdk_client.py`, constructed with **keyword arguments** |
@@ -95,7 +95,7 @@ Record it wherever the consuming project declares its dependencies — `requirem
 version and an unpinned entry moves the surface silently:
 
 ```
-univapay-client-sdk==1.2.5
+univapay-client-sdk==1.2.6
 ```
 
 Confirm what resolved — pip treats an already-satisfied requirement as nothing to do:
@@ -125,7 +125,7 @@ Clone it and read the clone — it is the source this pack documents:
 git clone --filter=blob:none --branch main https://github.com/univapay/univapay-client-python-sdk
 ```
 
-**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.5`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
+**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.6`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
 
 An existing copy, if you already have one, is in whichever of these applies:
 

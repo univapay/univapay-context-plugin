@@ -24,7 +24,7 @@ models, error handling, retries, testing), see the companion API-agnostic skills
 | --- | --- |
 | API | `Univapay Public API` |
 | Runtime dependencies | `apimatic_core_interfaces`, `apimatic_core`, `apimatic_faraday_client_adapter` — read the `add_dependency` lines in `univapay_client_sdk.gemspec` for the pinned versions |
-| Gem id | `univapay-client-sdk` (version `1.2.5`) — `s.name` / `s.version` in `univapay_client_sdk.gemspec` |
+| Gem id | `univapay-client-sdk` (version `1.2.6`) — `s.name` / `s.version` in `univapay_client_sdk.gemspec` |
 | Install | `gem install univapay-client-sdk` |
 | Require | `require 'univapay_client_sdk'` — loads `lib/univapay_client_sdk.rb`, which requires everything else |
 | Module | everything lives under `UnivapayClientSdk` |
@@ -84,7 +84,7 @@ gem install univapay-client-sdk
 In a Bundler project, add it to the `Gemfile` instead of installing it globally:
 
 ```ruby
-gem 'univapay-client-sdk', '1.2.5'
+gem 'univapay-client-sdk', '1.2.6'
 ```
 
 That line still expects the gem to resolve from a source. For the common unpublished case — an SDK
@@ -124,7 +124,7 @@ Clone it and read the clone — it is the source this pack documents:
 git clone --filter=blob:none --branch main https://github.com/univapay/univapay-client-ruby-sdk
 ```
 
-**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.5`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
+**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.6`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
 
 An existing copy, if you already have one, is in whichever of these applies:
 

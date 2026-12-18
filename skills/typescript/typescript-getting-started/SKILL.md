@@ -25,7 +25,7 @@ handling, retries, testing), see the companion API-agnostic skills: `typescript-
 | --- | --- |
 | API | `Univapay Public API` |
 | Runtime dependencies | always `@apimatic/core`, `@apimatic/schema`, `@apimatic/axios-client-adapter`, `@apimatic/authentication-adapters` and `tslib`; plus feature-gated ones — `@apimatic/oauth-adapters` (OAuth), `@apimatic/pagination` (paginated endpoints), `@apimatic/sse` (`text/event-stream` endpoints), `@apimatic/xml-adapter` (XML APIs). **`package.json` `dependencies` is authoritative — read it rather than assuming this list is complete.** |
-| npm package id | `univapay-client-sdk` (version `1.2.5`) — the `"name"` in `package.json` |
+| npm package id | `univapay-client-sdk` (version `1.2.6`) — the `"name"` in `package.json` |
 | Install | `npm install univapay-client-sdk` |
 | Client | a single exported `Client` class, constructed with `new Client(config?: Partial<Configuration>)` |
 | Configuration | a plain `Configuration` **options object** (interface in `src/configuration.ts`), passed to the constructor; all fields optional via `Partial` |
@@ -77,7 +77,7 @@ saying so.
 
 ```json
 "dependencies": {
-  "univapay-client-sdk": "1.2.5"
+  "univapay-client-sdk": "1.2.6"
 }
 ```
 
@@ -125,7 +125,7 @@ Clone it and read the clone — it is the source this pack documents:
 git clone --filter=blob:none --branch main https://github.com/univapay/univapay-client-js-sdk
 ```
 
-**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.5`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
+**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.6`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
 
 An existing copy, if you already have one, is in whichever of these applies:
 

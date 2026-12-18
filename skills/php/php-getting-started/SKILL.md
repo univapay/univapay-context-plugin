@@ -24,7 +24,7 @@ handling, resilience, testing), see the companion skills: `php-client-initializa
 | --- | --- |
 | API | `Univapay Public API` |
 | Runtime dependencies | `apimatic/core`, `apimatic/core-interfaces`, `apimatic/unirest-php`, plus the `json` and `curl` PHP extensions — see `composer.json` `require` |
-| Composer package | `univapay/client-sdk` (SDK version `1.2.5`) — the `"name"` in `composer.json` |
+| Composer package | `univapay/client-sdk` (SDK version `1.2.6`) — the `"name"` in `composer.json` |
 | Install | `composer require univapay/client-sdk` |
 | PSR-4 root namespace | `UnivaPay` → `src/` (`composer.json` `autoload.psr-4`) — **this, not the package name, is what `use` statements reference** |
 | PHP version | per `composer.json` `require.php` (these SDKs target `^7.2 \|\| ^8.0`) |
@@ -110,7 +110,7 @@ publishes a new version, so pin rather than float:
 
 ```json
 "require": {
-    "univapay/client-sdk": "1.2.5"
+    "univapay/client-sdk": "1.2.6"
 }
 ```
 
@@ -149,7 +149,7 @@ Clone it and read the clone — it is the source this pack documents:
 git clone --filter=blob:none --branch main https://github.com/univapay/univapay-client-php-sdk
 ```
 
-**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.5`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
+**The clone is a branch; your install is pinned.** Check out the tag matching `1.2.6`, the version installed above before you read anything from it — a branch keeps moving after a release is cut, so the default checkout can be a different SDK than the one you compile against, and nothing in the tree will tell you. `git ls-remote --tags` lists what the repository offers; if no tag matches, treat every signature you read as unconfirmed rather than assuming it carried over. Clone it outside your project directory and treat it as read-only. It is a reference, not a dependency: what you build against is the package installed above, never this checkout.
 
 An existing copy, if you already have one, is in whichever of these applies:
 
